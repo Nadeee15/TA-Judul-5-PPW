@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kalkulator Interaktif</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+  <div class="calculator" aria-label="Kalkulator Interaktif">
+    <div class="display">
+      <div class="top-row">
+        <span id="memoryIndicator"></span>
+        <span>Calculator</span>
+      </div>
+      <div id="expressionDisplay"></div>
+      <input id="mainDisplay" type="text" value="0" readonly aria-label="Layar kalkulator">
+    </div>
+
+    <div class="buttons">
+      <button class="memory" data-action="MC">MC</button>
+      <button class="memory" data-action="MR">MR</button>
+      <button class="memory" data-action="M+">M+</button>
+      <button class="memory" data-action="M-">M-</button>
+
+      <button class="function" data-action="CE">CE</button>
+      <button class="function" data-action="C">C</button>
+      <button class="operator" data-operator="÷">÷</button>
+      <button class="operator" data-operator="×">×</button>
+
+      <button data-digit="7">7</button>
+      <button data-digit="8">8</button>
+      <button data-digit="9">9</button>
+      <button class="operator" data-operator="-">-</button>
+
+      <button data-digit="4">4</button>
+      <button data-digit="5">5</button>
+      <button data-digit="6">6</button>
+      <button class="operator" data-operator="+">+</button>
+
+      <button data-digit="1">1</button>
+      <button data-digit="2">2</button>
+      <button data-digit="3">3</button>
+      <button class="equal" data-action="=">=</button>
+
+      <button class="span-2" data-digit="0">0</button>
+      <button data-action=".">.</button>
+      <button style="visibility:hidden;"></button>
+    </div>
+ </div>
+
+  <aside class="history">
+    <h3>History (5 terakhir)</h3>
+    <ul id="historyList" class="history-list"></ul>
+    <small>Klik tombol = untuk menambahkan ke history.</small>
+  </aside>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
