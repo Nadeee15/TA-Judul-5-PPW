@@ -12,10 +12,9 @@ Setiap hasil perhitungan otomatis masuk ke history, dengan maksimal lima riwayat
 Struktur program terdiri dari tiga file utama:
 index.html untuk tampilan, style.css untuk desain, dan script.js untuk logika kalkulator. Aplikasi bisa langsung dijalankan melalui browser dengan membuka file index.html.
 
-## Hasil Tampilan (Desktop dan Mobile)
+## Hasil Tampilan
 
-| Komponen | Desktop |
-|---------|---------|
-| **Kalkulator & History** | ![Desktop](./Hasil/Screenshot%202025-11-24%20132244.png) |
+![Desktop](./Hasil/Screenshot%202025-11-24%20132244.png)
+
 
 Terima Kasih!
